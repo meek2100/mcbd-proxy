@@ -18,7 +18,7 @@ package-mode = false
 [tool.poetry.dependencies]
 python = ">=3.11,<3.13"
 aiodocker = "0.27.0"
-mcstatus = "15.0.0"
+mcstatus = "15.0.1"
 prometheus-client = "0.26.0"
 structlog = "26.1.0"
 colorama = "0.4.6"
